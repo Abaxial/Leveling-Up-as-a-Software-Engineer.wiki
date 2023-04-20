@@ -77,5 +77,3 @@ High-level steps:
 
    - Consider using tools like Jenkins, GitHub Actions, or other CI/CD pipelines to automate deployments.
    - Regularly update dependencies and apply security patches for both your server environment and application code.
-
-Feel free to prompt me if you need further clarification or details on any of the steps mentioned above.
